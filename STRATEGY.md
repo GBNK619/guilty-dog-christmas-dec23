@@ -8,3 +8,5 @@ Judge: instant laugh, story at a glance, expression, craft. Gate: PNG/JPEG 1024x
 - Evidence trail: gravy on chin dripping, right paw and foot coated, gravy paw prints from platter to dog to foreground, scattered peas/carrots, broken plate, lone untouched sprout on the turkey.
 - Thumbnail legibility: bold shapes, high contrast (deep teal wall, warm golden dog, red rug/hat), no text, no external assets.
 - Craft: deterministic pixel-by-pixel pure TypeScript PNG (own CRC32 + zlib encoder), size validated <=1MiB in code.
+
+Validated locally before submission.
